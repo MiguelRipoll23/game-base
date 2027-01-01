@@ -1,4 +1,4 @@
-# Game server
+# Game base
 
 A game server for multiplayer peer-to-peer games.
 
